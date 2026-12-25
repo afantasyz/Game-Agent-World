@@ -1,0 +1,322 @@
+.role-picker {
+  display: grid;
+  gap: 9px;
+  padding: 18px 22px 24px;
+  overflow: auto;
+}
+.role-picker button {
+  justify-content: flex-start;
+  gap: 13px;
+  border: 2px solid #cf9f65;
+  background: #fff9e2;
+  padding: 10px 14px;
+  box-shadow: 0 2px #b27a50;
+}
+.role-picker button:enabled:hover {
+  background: #ffdb8d;
+}
+.role-picker small {
+  margin-left: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 55%;
+}
+.game.defending,
+.game.with-agents.defending {
+  --battle-width: clamp(264px, 23vw, 320px);
+  grid-template-columns: minmax(0, 1fr) var(--battle-width);
+  background: #19192e;
+}
+.defending .hud,
+.defending .agentbar {
+  grid-column: 1/-1;
+}
+.defending .viewport {
+  min-width: 0;
+  background: radial-gradient(#454364, #1d1b35);
+}
+.battle-camera,
+.battle-heading,
+.battle-heading strong,
+.battle-boss div,
+.battle-phase,
+.battle-buttons,
+.battle-skills,
+.battle-member {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.battle-camera button[aria-pressed='true'],
+.defending .leave-battle {
+  background: #514153;
+  box-shadow: inset 0 0 0 1px #e0ad75;
+  color: #ffcf80;
+}
+.defense-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+  padding: 15px;
+  gap: 10px;
+  background: linear-gradient(#312b46, #251f36);
+  border-left: 2px solid #50445c;
+  color: #fff0d7;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.battle-heading,
+.battle-boss div,
+.battle-phase {
+  justify-content: space-between;
+}
+.battle-heading strong {
+  font-size: 16px;
+}
+.battle-heading b {
+  color: #ffda8b;
+}
+.battle-phase {
+  color: #dfd5f0;
+}
+.battle-boss {
+  display: grid;
+  gap: 5px;
+  color: #ffcc9d;
+}
+.battle-boss.warning {
+  color: #ff959b;
+}
+.battle-team,
+.battle-actions {
+  display: grid;
+  gap: 6px;
+}
+.battle-member {
+  width: 100%;
+  min-width: 0;
+  padding: 7px 9px;
+  color: #f2edfa;
+  gap: 5px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  border: 1px solid transparent;
+  background: #ffffff0b;
+}
+.battle-member.my-role {
+  border-color: #d5af78;
+}
+.battle-member:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.battle-member:enabled,
+.battle-actions .aim-hint {
+  background: #574461;
+  color: #ffdf91;
+}
+.battle-member:enabled:hover,
+.battle-actions button:enabled:hover {
+  background: #6c5165;
+}
+.battle-member span,
+.battle-member b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  font-weight: 500;
+}
+.battle-member span {
+  color: #c2b8d6;
+  flex: 1;
+  text-align: left;
+}
+.battle-member em {
+  color: #72ccff;
+  font-style: normal;
+  margin-right: 4px;
+}
+.battle-member svg {
+  width: 15px;
+  height: 15px;
+}
+.battle-member.mage svg {
+  color: #d5b9ff;
+}
+.battle-member.archer svg {
+  color: #92d5ff;
+}
+.battle-member.tank svg {
+  color: #ffcf80;
+}
+.battle-member.producer svg {
+  color: #85eebf;
+}
+.battle-member svg.charged {
+  color: #ffdf76;
+  fill: currentColor;
+}
+.defense-panel progress {
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.defense-panel progress::-webkit-progress-bar {
+  background: #16132a;
+}
+.defense-panel progress::-webkit-progress-value {
+  background: #77d7ac;
+  border-radius: 4px;
+}
+.battle-boss progress::-webkit-progress-value,
+.defense-panel progress.low::-webkit-progress-value {
+  background: #f48182;
+}
+.battle-feed {
+  display: flex;
+  flex-direction: column;
+  min-height: 64px;
+  flex: 1;
+  color: #d2c3db;
+  gap: 8px;
+}
+.battle-feed > div {
+  overflow: auto;
+  overflow-wrap: anywhere;
+  flex: 1 1 auto;
+  scrollbar-width: thin;
+  user-select: text;
+}
+.battle-feed p {
+  margin: 3px 0;
+  line-height: 1.5;
+}
+.battle-feed p:first-child,
+.battle-chat {
+  color: #fff0d7;
+}
+.battle-chat {
+  padding-top: 4px;
+  border-top: 1px solid #5e506a;
+}
+.battle-chat b {
+  color: #ffcf80;
+}
+.battle-actions button {
+  padding: 8px 4px;
+  flex: 1;
+  gap: 6px;
+  background: #4c405d;
+}
+#defense-control:focus {
+  outline: 2px solid #ffe6a0;
+  outline-offset: 2px;
+}
+.battle-actions .battle-start,
+.battle-actions button[aria-pressed='true'] {
+  background: #ffc972;
+  color: #422839;
+}
+.battle-actions .battle-start:enabled:hover,
+.battle-actions button[aria-pressed='true']:enabled:hover {
+  background: #ffda96;
+}
+.battle-result {
+  position: fixed;
+  left: calc((100vw - var(--battle-width)) / 2);
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 24px 46px;
+  text-align: center;
+  background: #2e2541ef;
+  border: 2px solid #dda970;
+  border-radius: 16px;
+  box-shadow: 0 10px 32px #18142680;
+}
+.battle-result strong {
+  font-size: 23px;
+  color: #ffdb8a;
+  margin-left: 8px;
+}
+.battle-result p {
+  margin: 9px 0 14px;
+  font-size: 15px;
+}
+.battle-result button {
+  background: #594763;
+}
+@media (max-height: 790px) {
+  .defense-panel {
+    padding: 9px 12px;
+    gap: 6px;
+  }
+  .battle-member {
+    padding: 5px 8px;
+    gap: 4px;
+  }
+  .battle-team {
+    gap: 4px;
+  }
+  .battle-feed {
+    gap: 4px;
+  }
+  .battle-actions button {
+    padding: 6px 4px;
+  }
+}
+
+.hud .battle-turn.player_turn,
+.hud .battle-points .ready {
+  color: #94d8ff;
+}
+.hud .battle-turn.enemy_turn {
+  color: #ffa3a3;
+}
+.hud .battle-points small {
+  color: #baa8bb;
+  padding: 3px 7px;
+  border: 1px solid currentColor;
+  border-radius: 5px;
+}
+.hud .battle-force {
+  font-size: 13px;
+  background: transparent;
+  border: 1px solid #967990;
+}
+.battle-member small {
+  padding: 1px 4px;
+  font-size: 11px;
+  line-height: 1.45;
+  border-radius: 4px;
+}
+.battle-member .pending {
+  color: #a4e7ff;
+  background: #2b4966;
+}
+.battle-member .acted {
+  color: #cec3d8;
+  background: #ffffff0e;
+}
+.battle-skills:has(> :nth-child(3)) {
+  gap: 4px;
+}
+.battle-skills:has(> :nth-child(3)) button {
+  gap: 3px;
+  font-size: 12px;
+}
+@media (max-width: 1110px) {
+  .battle-camera {
+    gap: 3px;
+  }
+  .hud .battle-camera button {
+    padding: 6px;
+    font-size: 13px;
+  }
+  .hud .battle-turn {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,40 @@
+# npm / Electron / Vite
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+*.tsbuildinfo
+/dsh-agent-world-bridge-*.tgz
+/art-work/v2-chibi/packs/*.zip
+/art-work/v2-chibi/packs/*.partial
+/art-work/v2-chibi/rebuild/
+
+# Local configuration, credentials and data
+.env
+.env.*
+!.env.example
+.npmrc
+*.local
+*.key
+*.pem
+*.pfx
+*.sqlite*
+*.db
+agent-world-bridge.json
+/userData/
+/saves/
+/portraits/
+/uploads/
+/workspace/
+/mods/
+/.dsh/
+/.codex/
+/.agents/
+
+# Desktop and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

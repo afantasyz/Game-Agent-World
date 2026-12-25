@@ -1,0 +1,21 @@
+{
+  "name": "dsh-agent-world-bridge",
+  "version": "0.10.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "description": "Local desktop session bridge for 星屿小屋",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "world-tools.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

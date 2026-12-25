@@ -1,0 +1,1011 @@
+{
+  "id": "chibi_star_cabin",
+  "name": "星屿小屋 · 星糖家园",
+  "version": "0.6.0",
+  "author": "星屿小屋 GPT 美术组；角色原型及立绘署名见 credits",
+  "license": "非商业同人合包，许可逐项适用；小鲸 CC BY-NC-SA 4.0",
+  "description": "小鲸、星辉、墨青、千问的五区家园与《星屿守卫战》。保留四向行走与日常动作、庭院种植区、20 件道具及卧室小街机；新增星夜广场、水晶战术控制台和三类敌人。默认玩家外观，非官方同人作品。",
+  "renderMode": "smooth",
+  "skins": [
+    "skins/ai_deepseek/skin.json",
+    "skins/ai_codex/skin.json",
+    "skins/ai_gemini/skin.json",
+    "skins/ai_qwen/skin.json"
+  ],
+  "credits": [
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 加工：正面头像裁剪。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_deepseek/portrait.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 加工：呼吸与头发摆动。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_deepseek/idle.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 加工：裙摆遮挡及双脚分层侧走。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_deepseek/walk_side.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：正面头像裁剪。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_codex/portrait.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：呼吸与头发摆动。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_codex/idle.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：裙摆遮挡及双脚分层侧走。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_codex/walk_side.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：正面头像裁剪。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_gemini/portrait.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：呼吸与头发摆动。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_gemini/idle.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：裙摆遮挡及双脚分层侧走。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_gemini/walk_side.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：正面头像裁剪。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_qwen/portrait.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：呼吸与头发摆动。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_qwen/idle.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 加工：裙摆遮挡及双脚分层侧走。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。",
+      "target": "skins/ai_qwen/walk_side.png"
+    },
+    {
+      "target": "tiles/living_room_bg.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/room.png",
+      "note": "客厅整图 · 依 22×16 格映射四个出口和地毯；不含交互家具。"
+    },
+    {
+      "target": "tiles/obj_living_sofa.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "三人沙发 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/obj_living_table.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "茶几果盘 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/obj_living_cat_nest.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "团子抱枕篮 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/obj_living_fireplace.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "砖砌壁炉 · 透明裁切，底边对齐，叠加炉火"
+    },
+    {
+      "target": "tiles/obj_living_fireplace_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "砖砌壁炉 · 未燃木柴，与开启态同画布"
+    },
+    {
+      "target": "tiles/obj_living_tv.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "复古电视 · 透明裁切，底边对齐，叠加晴日风景屏"
+    },
+    {
+      "target": "tiles/obj_living_tv_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "复古电视 · 暗屏，与开启态同画布"
+    },
+    {
+      "target": "tiles/obj_living_board.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "家园公告板 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/obj_living_floor_lamp.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "落地灯 · 透明裁切，底边对齐，叠加暖色灯罩"
+    },
+    {
+      "target": "tiles/obj_living_floor_lamp_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "落地灯 · 未点亮，与开启态同画布"
+    },
+    {
+      "target": "tiles/obj_living_armchair.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "云朵沙发 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/obj_living_plant_w.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/decor.png",
+      "note": "龟背竹 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/obj_living_display_shelf.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/v2_1/shelf.png",
+      "note": "纪念品柜 · 透明裁切，底边对齐"
+    },
+    {
+      "target": "tiles/study_room_bg.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/study.png",
+      "note": "静谧书房 · 东门与星月地毯；2× 分区配准，不含互动对象"
+    },
+    {
+      "target": "tiles/kitchen_dining_bg.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/kitchen.png",
+      "note": "暖光餐厨 · 西门与樱桃格纹餐垫；2× 分区配准，不含互动对象"
+    },
+    {
+      "target": "tiles/bedroom_bg.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/bedroom.png",
+      "note": "温馨卧室 · 南门与云朵地毯；2× 分区配准，不含互动对象"
+    },
+    {
+      "target": "tiles/courtyard_bg.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/courtyard_bg.png",
+      "note": "阳光庭院 · 参考 0.4.0 庭院重绘空景，叠合本次手绘草坪 meadow.png 和地貌母图，2× 分区配准：北门双列石道 [11,0,2,13]、左右各 3 列 2 行裸土、左下草坪及右下干岸。不含互动件和水面。"
+    },
+    {
+      "target": "tiles/obj_living_clock.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "木质落地钟 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_living_stool.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "编织圆凳 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_living_plant_e.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "琴叶榕盆栽 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_living_coat_rack.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "玄关衣帽架与伞桶 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_lamp.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "护眼绿罩台灯 · 透明裁切，底边配准 · 桌面抬高 69px（2×） · 绿罩台灯，金黄灯芯 / 深绿灭灯 · 开启态"
+    },
+    {
+      "target": "tiles/obj_study_lamp_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/lamp.png",
+      "note": "护眼绿罩台灯 · 透明裁切，底边配准 · 桌面抬高 69px（2×） · 绿罩台灯，金黄灯芯 / 深绿灭灯 · 关闭态"
+    },
+    {
+      "target": "tiles/obj_study_guidebook.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "家园手记与指南 · 透明裁切，底边配准 · 桌面抬高 63px（2×）"
+    },
+    {
+      "target": "tiles/obj_study_computer.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "复古小电脑 · 透明裁切，底边配准 · 桌面抬高 64px（2×）"
+    },
+    {
+      "target": "tiles/obj_study_globe.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "黄铜地球仪 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_chair.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/small.png",
+      "note": "书桌木椅 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_bookshelf.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "胡桃木大书架 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_bookshelf_e.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "画册与风物书架 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_desk.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "宽大实木书桌 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_easel.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "木质画架 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_cushion.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "毛绒阅读懒人垫 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_study_window_bench.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "飘窗软榻 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_counter.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "奶油料理台与水槽 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_table.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "原木四人餐桌 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_pantry.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/wide.png",
+      "note": "零食与烘焙架 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_stove.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "暖色灶台与炖锅 · 透明裁切，底边配准 · 橘锅和蒸汽 / 关火静置 · 开启态"
+    },
+    {
+      "target": "tiles/obj_kitchen_stove_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/asleep.png",
+      "note": "暖色灶台与炖锅 · 透明裁切，底边配准 · 橘锅和蒸汽 / 关火静置 · 关闭态"
+    },
+    {
+      "target": "tiles/obj_kitchen_coffee.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "手冲咖啡与红茶角 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_fridge.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "圆角奶油小冰箱 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_chair_n.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "餐椅 · 北 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_chair_n2.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "餐椅 · 东北 · 透明裁切，底边配准 · 同款复用 kitchen_chair_n"
+    },
+    {
+      "target": "tiles/obj_kitchen_chair_s.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "餐椅 · 南 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_kitchen_chair_s2.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "餐椅 · 东南 · 透明裁切，底边配准 · 同款复用 kitchen_chair_s"
+    },
+    {
+      "target": "tiles/obj_bed_nightstand.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "床头柜与星星夜灯 · 透明裁切，底边配准 · 鹅黄星灯 / 磨砂灰星灯 · 开启态"
+    },
+    {
+      "target": "tiles/obj_bed_nightstand_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/asleep.png",
+      "note": "床头柜与星星夜灯 · 透明裁切，底边配准 · 鹅黄星灯 / 磨砂灰星灯 · 关闭态"
+    },
+    {
+      "target": "tiles/obj_bed_vanity.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "圆镜梳妆台 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_bed_musicbox.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "星空八音盒矮柜 · 透明裁切，底边配准 · 金色月亮 / 静止银月 · 开启态"
+    },
+    {
+      "target": "tiles/obj_bed_musicbox_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/asleep.png",
+      "note": "星空八音盒矮柜 · 透明裁切，底边配准 · 金色月亮 / 静止银月 · 关闭态"
+    },
+    {
+      "target": "tiles/obj_bed_chair.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/inside.png",
+      "note": "毛绒小靠椅 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_bed_main.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "蓬松云朵双人床 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_bed_wardrobe.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "原木大衣柜 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_bed_plush_sofa.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "糯米团子豆袋沙发 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_bed_diary_desk.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "窗边心情手账桌 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_bed_plant.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "多肉小花架 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_tree.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "大橡树 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_swing.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "双人藤编秋千 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_bench.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "树下木长椅 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_picnic.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/large.png",
+      "note": "格纹野餐垫与茶点篮 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_mailbox.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "庭院信箱 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_lantern_w.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "暖光石灯笼 · 西 · 透明裁切，底边配准 · 苔石灯窗 · 暖光 / 暗窗 · 开启态"
+    },
+    {
+      "target": "tiles/obj_yard_lantern_e.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "暖光石灯笼 · 东 · 透明裁切，底边配准 · 同款复用 yard_lantern_w · 苔石灯窗 · 暖光 / 暗窗 · 开启态"
+    },
+    {
+      "target": "tiles/obj_yard_lantern_w_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "暖光石灯笼 · 西 · 透明裁切，底边配准 · 苔石灯窗 · 暖光 / 暗窗 · 关闭态"
+    },
+    {
+      "target": "tiles/obj_yard_lantern_e_off.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "暖光石灯笼 · 东 · 透明裁切，底边配准 · 同款复用 yard_lantern_w · 苔石灯窗 · 暖光 / 暗窗 · 关闭态"
+    },
+    {
+      "target": "tiles/obj_yard_flowers_w.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_flowers_w.png",
+      "note": "绣球花坛 · 一 (15,2) · 奶白矮栅栏 · 粉蓝、淡紫绣球花簇。替换旧三格西花坛。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_pond.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "锦鲤小池塘 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_flowers_e.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_flowers_e.png",
+      "note": "向日葵花坛 · 三 (21,2) · 奶白矮栅栏 · 三朵明黄向日葵配两朵小白花。替换旧三格东花坛。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_telescope.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "观星小望远镜 · 透明裁切，底边配准"
+    },
+    {
+      "target": "tiles/obj_yard_garden_bed.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_garden_bed.png",
+      "note": "草莓菜畦 · 一 (1,2) · 蜂蜜木菜箱 · 两排七颗草莓，右侧叶下再藏一颗，点缀白花。替换旧三格菜园。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_windchime.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/home/yardprops.png",
+      "note": "木架风铃柱 · 透明裁切，底边配准"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 south.png）；正面交替迈步，裙摆遮挡与双脚分层，手臂反向摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_deepseek/walk_down.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 backs.png）；背面重绘，按背视图安排发饰、尾巴及折扇；独立双脚、发梢随步摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_deepseek/walk_up.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sit.png）；坐姿双脚交替轻晃，手放膝上，重心留在座面，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_deepseek/sit.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 books.png、turn.png、page.png）；双手捧书，视线跟读、眨眼、抬页、过中缝和落页，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_deepseek/read.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sleep.png）；闭眼倚手，胸肩起伏，头部随呼吸轻摇，不绘被褥，逐帧绑定与透明排帧，6 帧 / 3 fps。",
+      "target": "skins/ai_deepseek/sleep.png"
+    },
+    {
+      "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "CC BY-NC-SA 4.0",
+      "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 happy.png、between.png、wave.png）；弯眼笑，挥手由脸侧展开再收回，发梢和衣袖跟随，逐帧绑定与透明排帧，6 帧 / 6 fps。",
+      "target": "skins/ai_deepseek/happy.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 south.png）；正面交替迈步，裙摆遮挡与双脚分层，手臂反向摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_codex/walk_down.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 backs.png）；背面重绘，按背视图安排发饰、尾巴及折扇；独立双脚、发梢随步摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_codex/walk_up.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sit.png）；坐姿双脚交替轻晃，手放膝上，重心留在座面，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_codex/sit.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 books.png、turn.png、page.png）；双手捧书，视线跟读、眨眼、抬页、过中缝和落页，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_codex/read.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sleep.png）；闭眼倚手，胸肩起伏，头部随呼吸轻摇，不绘被褥，逐帧绑定与透明排帧，6 帧 / 3 fps。",
+      "target": "skins/ai_codex/sleep.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "墨青 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：白色垂袖长裙、分节龙角，去颈部留白和腰间双徽，保留右侧单枚发饰与胸前菱形宝石。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 happy.png、between.png、wave.png）；弯眼笑，挥手由脸侧展开再收回，发梢和衣袖跟随，逐帧绑定与透明排帧，6 帧 / 6 fps。",
+      "target": "skins/ai_codex/happy.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 south.png）；正面交替迈步，裙摆遮挡与双脚分层，手臂反向摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_gemini/walk_down.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 backs.png）；背面重绘，按背视图安排发饰、尾巴及折扇；独立双脚、发梢随步摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_gemini/walk_up.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sit.png）；坐姿双脚交替轻晃，手放膝上，重心留在座面，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_gemini/sit.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 books.png、turn.png、page.png）；双手捧书，视线跟读、眨眼、抬页、过中缝和落页，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_gemini/read.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sleep.png）；闭眼倚手，胸肩起伏，头部随呼吸轻摇，不绘被褥，逐帧绑定与透明排帧，6 帧 / 3 fps。",
+      "target": "skins/ai_gemini/sleep.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "星辉 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：长发蓝紫渐变、猫耳尾、玫红金异瞳、虹彩星、短裙。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 happy.png、between.png、wave.png）；弯眼笑，挥手由脸侧展开再收回，发梢和衣袖跟随，逐帧绑定与透明排帧，6 帧 / 6 fps。",
+      "target": "skins/ai_gemini/happy.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 south.png）；正面交替迈步，裙摆遮挡与双脚分层，手臂反向摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_qwen/walk_down.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 backs.png）；背面重绘，按背视图安排发饰、尾巴及折扇；独立双脚、发梢随步摆动，逐帧绑定与透明排帧，8 帧 / 10 fps。",
+      "target": "skins/ai_qwen/walk_up.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sit.png）；坐姿双脚交替轻晃，手放膝上，重心留在座面，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_qwen/sit.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 books.png、turn.png、page.png）；双手捧书，视线跟读、眨眼、抬页、过中缝和落页，逐帧绑定与透明排帧，6 帧 / 4 fps。",
+      "target": "skins/ai_qwen/read.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 sleep.png）；闭眼倚手，胸肩起伏，头部随呼吸轻摇，不绘被褥，逐帧绑定与透明排帧，6 帧 / 3 fps。",
+      "target": "skins/ai_qwen/sleep.png"
+    },
+    {
+      "author": "ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+      "source": "https://www.bilibili.com/opus/1233069202138464289",
+      "license": "ZipZipPipe 作者声明 · 署名、非商业二创（非标准许可）",
+      "note": "千问 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：斜帽、几何帽徽、白色盘扣长衣、藏蓝披肩与折扇。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，非商业 Q 版二创。 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1bARXBYEZz/ 仅含改绘图，不含原立绘。 以 v2.5 定稿为底，内置 image_gen 辅助绘制动作稿（art-work/v2-chibi/source/life/ 下的 happy.png、between.png、wave.png）；弯眼笑，挥手由脸侧展开再收回，发梢和衣袖跟随，逐帧绑定与透明排帧，6 帧 / 6 fps。",
+      "target": "skins/ai_qwen/happy.png"
+    },
+    {
+      "target": "tiles/item_latte.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_latte.png",
+      "note": "手冲拿铁 · 奶白胖陶瓷马克杯，拉花爱心奶泡冒着小热气。依据《物品栏与道具系统设计》第三节，以项目自制 obj_kitchen_coffee、obj_living_table 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_cocoa.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_cocoa.png",
+      "note": "暖心热可可 · 暖橘圆杯，飘着两颗胖乎乎白棉花糖的热可可。依据《物品栏与道具系统设计》第三节，以项目自制 item_latte 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_soup.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_soup.png",
+      "note": "奶油蘑菇汤 · 奶黄小陶碗，乳白浓汤配小蘑菇片与欧芹叶。依据《物品栏与道具系统设计》第三节，以项目自制 item_latte 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_cookie.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_cookie.png",
+      "note": "黄油曲奇 · 几块圆润金黄花朵形与小星星黄油曲奇。依据《物品栏与道具系统设计》第三节，以项目自制 item_latte 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_orange.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_orange.png",
+      "note": "甜小橘子 · 两颗圆滚滚亮橙色小蜜橘，顶着一片嫩绿叶。依据《物品栏与道具系统设计》第三节，以项目自制 obj_living_table、item_latte 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_strawberry.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_strawberry.png",
+      "note": "新鲜草莓 · 三颗饱满红彤彤带绿蒂的小草莓。依据《物品栏与道具系统设计》第三节，以项目自制 obj_kitchen_table、item_latte 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_hydrangea.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_hydrangea.png",
+      "note": "绣球花束 · 粉蓝与淡紫团状绣球花束，系着米白丝带。依据《物品栏与道具系统设计》第三节，以项目自制 obj_yard_flowers_w、item_strawberry 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_sunflower.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_sunflower.png",
+      "note": "灿烂向日葵 · 圆圆笑脸感金黄向日葵单枝，系牛皮纸小标。依据《物品栏与道具系统设计》第三节，以项目自制 obj_yard_flowers_e、item_strawberry 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_succulent.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_succulent.png",
+      "note": "迷你多肉盆 · 马卡龙色圆陶小花盆 + 胖乎乎莲座多肉。依据《物品栏与道具系统设计》第三节，以项目自制 obj_bed_plant、item_latte 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_postcard.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_postcard.png",
+      "note": "星屿明信片 · 圆角浅蓝手绘星空明信片，贴着小星星邮票。依据《物品栏与道具系统设计》第三节，以项目自制 obj_living_display_shelf、item_cookie 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_sketch.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_sketch.png",
+      "note": "水彩小画卡 · 迷你奶油色水彩卡片，画着太阳、橡树与小屋。依据《物品栏与道具系统设计》第三节，以项目自制 obj_study_easel、item_succulent 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_bookmark.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_bookmark.png",
+      "note": "星光书签 · 深蓝带金边圆角书签，垂着一颗小黄星流苏。依据《物品栏与道具系统设计》第三节，以项目自制 obj_living_display_shelf、item_cookie 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_crucian.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_crucian.png",
+      "note": "小青鲫 · 圆滚滚银青色呆萌小鲫鱼。依据《物品栏与道具系统设计》第三节，以项目自制 item_fish_tancho 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_tancho.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_tancho.png",
+      "note": "丹顶锦鲤 · 雪白胖锦鲤，额头一颗圆圆朱红斑。依据《物品栏与道具系统设计》第三节，以项目自制 obj_yard_pond、item_succulent 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_gold.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_gold.png",
+      "note": "碎金锦鲤 · 暖金闪闪带亮片感的圆润锦鲤。依据《物品栏与道具系统设计》第三节，以项目自制 item_fish_tancho 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_loach.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_loach.png",
+      "note": "雨滴泥鳅 · 浅蓝灰软萌小泥鳅，带着小水珠。依据《物品栏与道具系统设计》第三节，以项目自制 item_fish_tancho 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_star.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_star.png",
+      "note": "星鳞锦鲤 · 靛蓝星空色胖锦鲤，背鳍点缀金色小星星。依据《物品栏与道具系统设计》第三节，以项目自制 item_fish_tancho、item_bookmark 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_crab.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_crab.png",
+      "note": "小河蟹 · 橙红色圆壳小河蟹，举着一对小钳子。依据《物品栏与道具系统设计》第三节，以项目自制 item_fish_tancho、item_sunflower 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_bottle.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_bottle.png",
+      "note": "旧漂流瓶 · 透明浅绿圆肚玻璃瓶，软木塞，里卷一张纸条。依据《物品栏与道具系统设计》第三节，以项目自制 obj_kitchen_coffee、item_succulent 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/item_fish_boot.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/items/art/item_fish_boot.png",
+      "note": "青苔小木靴 · 暖棕色圆头小靴子，靴口冒着一撮嫩绿青苔。依据《物品栏与道具系统设计》第三节，以项目自制 obj_living_display_shelf、item_sunflower 为参考独立绘制。清理透明边缘、等比缩放至 128×128、居中并预留底边，用于背包和桌面。"
+    },
+    {
+      "target": "tiles/obj_yard_veg_2.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_veg_2.png",
+      "note": "番茄菜畦 · 二 (4,2) · 蜂蜜木菜箱 · 红橙番茄与星形黄花，右端小草莓呼应可采摘物。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_veg_3.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_veg_3.png",
+      "note": "萝卜菜畦 · 三 (7,2) · 蜂蜜木菜箱 · 三株粉肩白萝卜半埋土中，错落嫩绿萝卜缨。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_veg_4.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_veg_4.png",
+      "note": "香草菜畦 · 四 (1,4) · 蜂蜜木菜箱 · 罗勒、紫花细香葱与薄荷，区分黄绿和青绿叶簇。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_veg_5.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_veg_5.png",
+      "note": "草莓菜畦 · 五 (4,4) · 蜂蜜木菜箱 · 三颗草莓、白花、薄荷绿小水壶，呼应 0.4.0 菜畦。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_veg_6.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_veg_6.png",
+      "note": "浆果菜畦 · 六 (7,4) · 蜂蜜木菜箱 · 蓝紫两簇浆果、粉白铃花与青绿叶片。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_flowers_2.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_flowers_2.png",
+      "note": "蓝紫花坛 · 二 (18,2) · 奶白矮栅栏 · 蓝紫三色堇环抱两团蓝紫绣球，呼应可采摘物。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_flowers_4.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_flowers_4.png",
+      "note": "雏菊花坛 · 四 (15,4) · 奶白矮栅栏 · 四朵白瓣金心雏菊与两枚花苞。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_flowers_5.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_flowers_5.png",
+      "note": "绣球花坛 · 五 (18,4) · 奶白矮栅栏 · 双粉绣球与中央较低的丁香紫小花球。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_yard_flowers_6.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_yard_flowers_6.png",
+      "note": "向日葵花坛 · 六 (21,4) · 奶白矮栅栏 · 两大一小的橘金向日葵与两侧含苞花蕾。 按 2×1 占地导出 256×128 透明贴图，等比缩放，底边居中，无地面投影。"
+    },
+    {
+      "target": "tiles/obj_bed_console.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "source": "art-work/v2-chibi/source/yard/art/obj_bed_console.png",
+      "note": "星屿小街机 (8,2) · 参考卧室八音盒矮柜、手账桌、星灯及客厅电视，重绘暖木双摇杆小街机，屏显星星浮岛。2×1 占地，机身向上延展，底边居中，无投影。仅贴图，不注册玩法。"
+    },
+    {
+      "target": "tiles/inst_star_defense_bg.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "source": "art-work/v2-chibi/source/defense/art/inst_star_defense_bg.png",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "note": "1280×1024 · 星夜广场 · 原创俯视空景，蓝紫石砖、外沿微光星栏与中央浅色环星徽记。整幅缩放至 20×16 格 @ 2×，不含战术台、人物、敌人、血条和特效。"
+    },
+    {
+      "target": "tiles/obj_game_console.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "source": "art-work/v2-chibi/source/defense/art/obj_game_console.png",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "note": "256×160 · 水晶战术控制台 · 以本项目卧室小街机 obj_bed_console 为原型，保留奶白机身、暖木边和红蓝双摇杆，改绘星图双屏与青色水晶。副本北侧 (9,1)，2×1 占地。 透明主体等比缩放，水平居中，底边留 2 px，无地影或背景框。"
+    },
+    {
+      "target": "tiles/enemy_mob.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "source": "art-work/v2-chibi/source/defense/art/enemy_mob.png",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "note": "128×128 · 暗影史莱姆 · 参考本项目 item_fish_star 的星光色彩，重绘紫靛软糖体、卷尾呆毛、星芒眼与一颗小虎牙。 透明主体等比缩放，水平居中，底边留 9 px，无地影或背景框。"
+    },
+    {
+      "target": "tiles/enemy_elite.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "source": "art-work/v2-chibi/source/defense/art/enemy_elite.png",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "note": "160×160 · 星蚀骑士 · 以本批暗影史莱姆为造型参考，将卷尾变为紫色盔缨，重绘深蓝暗金短甲、星盾与短枪。 透明主体等比缩放，水平居中，底边留 9 px，无地影或背景框。"
+    },
+    {
+      "target": "tiles/enemy_boss.png",
+      "author": "星屿小屋 · GPT 美术组（内置 image_gen 辅助）",
+      "source": "art-work/v2-chibi/source/defense/art/enemy_boss.png",
+      "license": "星屿小屋项目原创美术，随本包供非商业使用",
+      "note": "224×224 · 暗夜星核领主 · 以本批星蚀骑士为造型参考，重绘卷角金冠、紫金斗篷与发光胸前星核；扩边保留双侧披风，幽焰下摆表现悬浮。 透明主体等比缩放，水平居中，底边留 9 px，无地影或背景框。"
+    }
+  ]
+}

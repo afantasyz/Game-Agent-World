@@ -1,0 +1,126 @@
+.climate {
+  margin: 6px 0 16px;
+  flex-wrap: wrap;
+}
+.climate button.active {
+  background: #c9deb7;
+}
+.climate select {
+  width: auto;
+}
+.cast p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 6px 0;
+}
+svg.trophy {
+  width: 64px;
+  height: 48px;
+  flex: none;
+  stroke: none;
+}
+.cast {
+  text-align: center;
+  padding: 16px 22px 20px;
+}
+.pool {
+  height: 124px;
+  overflow: hidden;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(#8cd7ca 16%, #71c6bb 16% 40%, #55b4b2 40% 68%, #459ba4 68%);
+  border: 3px solid #4c565d;
+  box-shadow: inset 0 5px #d6ebbc;
+}
+.pool:before,
+.pool:after {
+  content: '';
+  position: absolute;
+  top: 30%;
+  left: 9%;
+  width: 25px;
+  height: 3px;
+  background: #dffff2;
+  box-shadow:
+    11px 5px #b7eddb,
+    65px 32px #a5e3db,
+    36px 60px #68c1bd,
+    240px -18px #e1f4cd,
+    320px 38px #88d7cc;
+}
+.pool:after {
+  transform: rotate(180deg);
+  top: 76%;
+  left: 84%;
+}
+.pool i {
+  width: 12px;
+  height: 32px;
+  outline: 3px solid #5b4351;
+  background: linear-gradient(#ff6259 45%, #fff7de 45% 80%, #efa955 80%);
+  animation: bob 1.6s steps(5) infinite;
+}
+.pool i:after {
+  content: '';
+  position: absolute;
+  top: 29px;
+  left: -17px;
+  width: 46px;
+  height: 4px;
+  background: #cefff4;
+  box-shadow: 7px 6px #98d8d1;
+}
+.pool.bite i {
+  animation: none;
+  transform: translateY(24px);
+  height: 16px;
+}
+.pool.bite i:after {
+  top: 14px;
+}
+.pool b {
+  position: absolute;
+  top: 10px;
+  font: bold 48px monospace;
+  color: #ffe65d;
+  text-shadow:
+    3px 3px #743329,
+    -2px -2px #743329;
+}
+.pool svg.trophy {
+  width: 120px;
+  height: 90px;
+  filter: drop-shadow(0 5px #23566852);
+}
+.bite-meter {
+  background: #524352;
+  height: 8px;
+}
+.bite-meter div {
+  background: #ffb539;
+  height: 100%;
+}
+.cast [role='status'] {
+  margin: 14px 0;
+  font-weight: bold;
+}
+.cast em {
+  font-style: normal;
+  font-size: 13px;
+  background: #ffe29d;
+  padding: 3px 8px;
+  margin-left: 10px;
+}
+.cast button {
+  margin: auto;
+}
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(-4px);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}

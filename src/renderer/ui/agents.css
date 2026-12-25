@@ -1,0 +1,328 @@
+.game.with-agents {
+  grid-template-rows: 56px 60px minmax(0, 1fr) var(--chat-height);
+  grid-template-columns: minmax(0, 1fr);
+}
+.with-agents .banner {
+  top: 130px;
+}
+.agentbar,
+.residents,
+.observe-tabs {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.agentbar {
+  padding: 0 16px;
+  background: #251e30;
+  color: #ffedc3;
+  border-bottom: 2px solid #574050;
+}
+.residents {
+  flex: 1;
+  overflow-x: auto;
+}
+.agentbar button {
+  font-size: 13px;
+  text-align: left;
+  padding: 5px 10px;
+  border: 1px solid #684855;
+}
+.residents button {
+  min-width: 145px;
+  max-width: 208px;
+  flex: 1 0 145px;
+  justify-content: flex-start;
+  border: 0;
+}
+.residents span,
+.residents small {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.residents small {
+  color: #ccb5a9;
+  font-size: 12px;
+}
+.agentbar button:hover {
+  background: #553847;
+}
+.light {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #ad97a0;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px #513940;
+}
+.light.idle {
+  background: #90d88b;
+}
+.light.paused,
+.light.waking {
+  background: #ffd27a;
+}
+.light.thinking,
+.light.tool {
+  background: #7adce6;
+  box-shadow: 0 0 8px #61fddd;
+}
+.light.error {
+  background: #fc776a;
+}
+.agentbar .brake {
+  background: #713f44;
+}
+.agentbar button[aria-pressed='true'],
+.observe-tabs button[aria-pressed='true'] {
+  color: #412b2c;
+  background: #ffcb72;
+}
+.observe {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 24px;
+  gap: 12px;
+  min-height: 0;
+  overflow: auto;
+}
+.watch-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  white-space: nowrap;
+}
+.watch-line small:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.observe .activity {
+  background: #ffdf9e66;
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+  max-height: 76px;
+  overflow: auto;
+  padding: 9px 12px;
+  white-space: pre-wrap;
+}
+.observe .buttons {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.observe .buttons button {
+  border: 1px solid #c99257;
+  background: #ffedc0;
+  font-size: 14px;
+}
+.observe .buttons button:hover {
+  background: #ffdb96;
+}
+.observe .records {
+  min-height: 120px;
+}
+.observe select {
+  max-width: 280px;
+}
+.observe-tabs {
+  border-bottom: 2px solid #d49958;
+}
+.observe-tabs button {
+  flex: 1;
+  border-radius: 7px 7px 0 0;
+}
+.observe > *:not(.records) {
+  flex-shrink: 0;
+}
+.dsh-feedback {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.encyclopedia .entry-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 4px;
+  color: inherit;
+  text-align: left;
+  background: transparent;
+  box-shadow: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.encyclopedia .entry-title time {
+  margin-left: auto;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.encyclopedia .entry-title[aria-expanded='true'] {
+  background: #ffdf9e66;
+}
+.observe .records p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.light.executing_plan {
+  background: #b5abff;
+}
+
+.light.approval {
+  background: #ff9643;
+  box-shadow: 0 0 9px #ff853d;
+}
+.light.listening {
+  background: #89c7ff;
+}
+.residents button:has(.light.approval) {
+  background: #71442e;
+  color: #fff0b3;
+}
+.approval-card {
+  color: var(--ink);
+  background: #fff1cd;
+  border: 2px solid #975127;
+  border-radius: 10px;
+  padding: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.approval-card.floating {
+  position: fixed;
+  right: 18px;
+  top: 130px;
+  z-index: 9;
+  width: min(386px, 43vw);
+  box-shadow:
+    0 5px 0 #31233388,
+    0 10px 26px #180d2355;
+}
+.approval-card pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 24vh;
+  overflow: auto;
+  font:
+    13px/1.55 Consolas,
+    monospace;
+  background: #f3ddaf;
+  padding: 9px;
+  user-select: text;
+}
+.logview.personal {
+  min-height: 0;
+  flex: 1;
+}
+.dialog > .logview.personal {
+  padding: 18px 24px;
+}
+.personal .records p {
+  white-space: pre-wrap;
+}
+@media (max-width: 1140px) {
+  .bottom .guide {
+    display: none;
+  }
+}
+
+.resident {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  flex: 1 0 210px;
+  max-width: 325px;
+  border-radius: 8px;
+  background: #382c3a;
+}
+.resident.focused {
+  flex-basis: 475px;
+  max-width: 500px;
+  background: #3c3547;
+}
+.resident button:first-child {
+  min-width: 0;
+  max-width: none;
+  flex: 1;
+}
+.residents .focus-switch {
+  flex: none;
+  min-width: 0;
+  padding: 5px;
+  margin-right: 5px;
+  font-size: 12px;
+  color: #ffda8e;
+  border: 1px solid #886454;
+}
+.light.focus {
+  background: #e5a6ff;
+  box-shadow: 0 0 7px #bb7bda;
+}
+.focus-info {
+  flex: 1;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  color: #824472;
+}
+
+.observe .session-id {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.observe-tabs {
+  overflow-x: auto;
+}
+.observe-tabs button {
+  padding-inline: 8px;
+}
+.task-list {
+  flex: 1;
+  min-height: 0;
+  padding: 18px 24px;
+  overflow: auto;
+  user-select: text;
+}
+.observe > .task-list {
+  flex-shrink: 1;
+  min-height: 125px;
+  padding: 0 6px 8px;
+}
+.task-list h3 {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+.task-list article {
+  margin: 0 0 20px;
+  padding: 14px 16px;
+  border: 2px solid #d49c5d;
+  border-radius: 10px;
+  background: #fff6dc;
+}
+.task-list svg {
+  width: 18px;
+  height: 18px;
+  color: #ae642b;
+}
+.task-list p {
+  margin: 8px 0 2px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.task-list details {
+  border-bottom: 1px dashed #c79460;
+  padding: 9px 0;
+}
+.task-list summary {
+  cursor: pointer;
+}
+.task-list summary svg {
+  margin-inline: 6px;
+  vertical-align: middle;
+  color: #497a54;
+}
+.task-list time {
+  float: right;
+  font-size: 13px;
+}

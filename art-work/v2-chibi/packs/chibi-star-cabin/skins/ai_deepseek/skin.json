@@ -1,0 +1,75 @@
+{
+  "skinId": "ai_deepseek",
+  "renderMode": "smooth",
+  "displayHeightTiles": 1.75,
+  "anchor": {
+    "x": 0.5,
+    "y": 0.94
+  },
+  "portrait": "portrait.png",
+  "states": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 8,
+      "fps": 5
+    },
+    "walk_side": {
+      "sheet": "walk_side.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 8,
+      "fps": 10,
+      "facing": "right"
+    },
+    "walk_down": {
+      "sheet": "walk_down.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 8,
+      "fps": 10
+    },
+    "walk_up": {
+      "sheet": "walk_up.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 8,
+      "fps": 10
+    },
+    "sit": {
+      "sheet": "sit.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 6,
+      "fps": 4
+    },
+    "read": {
+      "sheet": "read.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 6,
+      "fps": 4
+    },
+    "sleep": {
+      "sheet": "sleep.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 6,
+      "fps": 3
+    },
+    "happy": {
+      "sheet": "happy.png",
+      "frameW": 200,
+      "frameH": 200,
+      "frames": 6,
+      "fps": 6
+    }
+  },
+  "credits": {
+    "author": "上善无形（原型）／ZipZipPipe（角色立绘）／星屿小屋 GPT 美术组（Q 版改编）",
+    "source": "https://www.bilibili.com/opus/1233069202138464289",
+    "license": "CC BY-NC-SA 4.0",
+    "note": "小鲸 · 沿用立绘版配色，圆脸短身、整块长发、去褶皱和细边：蓝白女仆长裙、鲸纹白围裙、白发箍、弯呆毛、侧鳍、深蓝鲸尾。作品集 https://www.pixiv.net/artworks/148186519，图录 https://genderswapai.com/zh-TW/ai-gijinka/gallery，许可 https://creativecommons.org/licenses/by-nc-sa/4.0/ 以发顶至下巴为头高，正侧身调为约二头身。 署名及创作声明：https://www.bilibili.com/video/BV1tE9XBbErS/ 仅含改绘图，不含原立绘。 另绘上、下行走以及坐、读、睡、挥手，分图改编说明见 mod.json。"
+  }
+}

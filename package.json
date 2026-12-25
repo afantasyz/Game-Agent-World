@@ -1,0 +1,37 @@
+{
+  "name": "agent-world",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/main.cjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:desktop": "esbuild src/main/main.ts src/preload/preload.ts --bundle --platform=node --external:electron --external:sql.js --entry-names=[name] --outdir=dist --out-extension:.js=.cjs",
+    "build": "npm run build:desktop && vite build",
+    "dev": "npm run build:desktop && node scripts/dev.mjs",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.545.0",
+    "pixi.js": "^8.10.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sql.js": "^1.13.0",
+    "yauzl": "^3.4.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sql.js": "^1.4.9",
+    "@types/yauzl": "^2.10.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "electron": "39.8.10",
+    "esbuild": "^0.25.10",
+    "prettier": "^3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,67 @@
+.resources {
+  height: min(76vh, 800px);
+  overflow: auto;
+  padding: 24px 30px;
+}
+.resources > .row {
+  margin: 15px 0 24px;
+  flex-wrap: wrap;
+}
+.resources article,
+.resource-info article {
+  background: #fff2d4;
+  border: 2px solid #ebc58e;
+  border-radius: 10px;
+  padding: 14px 17px;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+.resources article .line > b {
+  max-width: 44%;
+}
+.resources article button {
+  flex: none;
+}
+.resources p,
+.resource-info p,
+.mod-tags {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 6px 0 0;
+  user-select: text;
+}
+.mod-tags b {
+  color: #476c59;
+}
+.mod-note,
+.resources [role='alert'],
+.resource-info [role='alert'] {
+  color: #9e4128;
+}
+.mod-empty {
+  text-align: center;
+  padding: 9vh 20px;
+  color: #906548;
+}
+.mod-empty svg {
+  width: 48px;
+  height: 48px;
+}
+.resource-info.editor {
+  padding-bottom: 24px;
+}
+.resource-info article {
+  margin: 0;
+}
+.resource-info .row {
+  flex-wrap: wrap;
+}
+.shelf:not(.wide) nav button {
+  font-size: 14px;
+  gap: 4px;
+  white-space: nowrap;
+}
+.shelf:not(.wide) nav svg {
+  width: 17px;
+  height: 17px;
+}
