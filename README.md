@@ -91,6 +91,5 @@ npm start
 | [小鲸](art-work/v2-chibi/packs/chibi-star-cabin/skins/ai_deepseek/skin.json) | 鲸鱼娘原型：**上善无形**；DeepSeek 形象与立绘：**ZipZipPipe**。[创作说明](https://www.bilibili.com/video/BV1tE9XBbErS/) · 改绘沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业性使用、相同方式共享） |
 | [墨青](art-work/v2-chibi/packs/chibi-star-cabin/skins/ai_codex/skin.json)、[星辉](art-work/v2-chibi/packs/chibi-star-cabin/skins/ai_gemini/skin.json)、[千问](art-work/v2-chibi/packs/chibi-star-cabin/skins/ai_qwen/skin.json) | 立绘：**ZipZipPipe**。依[作者声明](https://www.bilibili.com/video/BV1bARXBYEZz/)署名、非商业二创，未套用小鲸的 CC 许可。 |
 
-家园、家具、道具与守卫战美术由项目使用图像生成工具辅助制作，随包供非商业使用。详见 [逐图署名、来源及改动说明](art-work/v2-chibi/packs/chibi-star-cabin/mod.json)。感谢 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 提供画风参考、[ai-girls-atlas](https://github.com/HABAI182/ai-girls-atlas) 提供拟人形象资料参考。
-
+家园、家具、道具与守卫战美术由项目使用图像生成工具辅助制作，随包供非商业使用。详见 [逐图署名、来源及改动说明](art-work/v2-chibi/packs/chibi-star-cabin/mod.json)。
 **代码与美术分开看待。** 本仓库尚未为项目源码指定开源许可证。上述素材说明只适用于相应资源，第三方依赖沿用各自的许可。
